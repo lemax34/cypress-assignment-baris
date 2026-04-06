@@ -1,0 +1,13 @@
+{
+  "category": "Laptops",
+  "productCount": 2,
+
+  "purchaseInfo": {
+    "name": "Test User",
+    "country": "Germany",
+    "city": "Berlin",
+    "creditCard": "4111111111111111",
+    "month": "12",
+    "year": "2026"
+  }
+}

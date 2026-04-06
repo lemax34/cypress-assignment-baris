@@ -1,0 +1,13 @@
+{
+  "login": {
+    "userNotExist": "User does not exist.",
+    "wrongPassword": "Wrong password.",
+    "emptyFields": "Please fill out Username and Password."
+  },
+  "product": {
+    "addedToCart": "Product added."
+  },
+  "purchase": {
+    "thankYou": "Thank you for your purchase!"
+  }
+}

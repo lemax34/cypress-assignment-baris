@@ -1,0 +1,14 @@
+{
+  "name": "talon",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:login": "cypress run --spec cypress/e2e/login.cy.js",
+    "cy:run:purchase": "cypress run --spec cypress/e2e/purchase.cy.js"
+  },
+  "devDependencies": {
+    "cypress": "^15.13.0"
+  }
+}
